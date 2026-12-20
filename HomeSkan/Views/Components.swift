@@ -31,8 +31,8 @@ struct ChipLabel: View {
     }
 }
 
-/// **The scan button**: the main action of the app, large and in the main colour, full width. Grey while scanning is not
-/// possible (no LiDAR, a scan already open).
+/// **The scan button**: the main action of the app, large and in the main colour, full width. Grey with a readable label
+/// while scanning is not possible (no LiDAR); in the main colour with a spinner while a scan is open.
 struct ScanButton: View {
     let title: String
     let scanning: Bool
@@ -40,6 +40,7 @@ struct ScanButton: View {
     let action: () -> Void
 
     var body: some View {
+        let active = enabled || scanning
         Button(action: action) {
             HStack(spacing: 10) {
                 if scanning {
@@ -49,13 +50,22 @@ struct ScanButton: View {
                 }
                 Text(title).font(.headline)
             }
-            .foregroundStyle(Theme.onPrimary)
+            .foregroundStyle(active ? Theme.onPrimary : Theme.secondary)
             .frame(maxWidth: .infinity, minHeight: 54)
         }
-        .buttonStyle(.borderedProminent)
-        .buttonBorderShape(.roundedRectangle(radius: 16))
-        .tint(Theme.primary)
+        // Our own style: iOS dims a disabled prominent button to near black, and its label could no longer be read.
+        .buttonStyle(ScanButtonStyle(fill: active ? Theme.primary : Theme.muted))
         .disabled(!enabled)
+    }
+}
+
+private struct ScanButtonStyle: ButtonStyle {
+    let fill: Color
+
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .background(fill, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+            .opacity(configuration.isPressed ? 0.8 : 1)
     }
 }
 

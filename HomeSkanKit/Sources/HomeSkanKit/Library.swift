@@ -173,16 +173,15 @@ public struct ScanReport: Equatable, Sendable {
 public struct ScanSummary: Equatable, Sendable {
     public var walls: Int
     public var objects: Int
-    /// Floor area in m², to 0.1; indoor scans only, and only when the room could be read.
+    /// Floor area (ground area outdoors) in m², to 0.1, when the room could be read. Outdoors too, unlike HomeSku's
+    /// list: the scan's details show that area, so its row says the same.
     public var area: Double?
 
     public init(_ scan: RoomScan) {
         walls = scan.room.walls.count
         objects = scan.room.objects.count
-        if scan.kind == .indoor {
-            let analysis = analyzeRoom(scan.room, kind: scan.kind)
-            if !analysis.empty && analysis.floorArea > 0 { area = (analysis.floorArea * 10).rounded() / 10 }
-        }
+        let analysis = analyzeRoom(scan.room, kind: scan.kind)
+        if !analysis.empty && analysis.floorArea > 0 { area = (analysis.floorArea * 10).rounded() / 10 }
     }
 }
 

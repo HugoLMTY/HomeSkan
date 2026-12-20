@@ -144,11 +144,16 @@ final class LibraryTests: XCTestCase {
         XCTAssertTrue(Library.timestamp(Date(timeIntervalSince1970: 0)).hasPrefix("1970-01-01T00:00:00.000"))
     }
 
-    func testTheSummaryGivesTheFloorAreaOfIndoorScansOnly() throws {
+    func testTheSummaryGivesTheAreaIndoorsAndOutdoors() throws {
         var s = try scan("s1", at: "2026-12-19T10:00:00.000Z")
         XCTAssertEqual(ScanSummary(s).area, 19.8)
         XCTAssertEqual(ScanSummary(s).walls, 4)
-        s.kind = .outdoor
-        XCTAssertNil(ScanSummary(s).area)
+        let terrace = try JSONDecoder().decode(RoomFixture.self, from: fixture("rooms/demo-terrace.json"))
+        s.kind = terrace.kind
+        s.room = terrace.room
+        XCTAssertEqual(ScanSummary(s).area, (analyzeRoom(terrace.room, kind: .outdoor).floorArea * 10).rounded() / 10)
+        XCTAssertNotNil(ScanSummary(s).area)
+        s.room = RoomData()
+        XCTAssertNil(ScanSummary(s).area, "nothing to read, no area")
     }
 }
