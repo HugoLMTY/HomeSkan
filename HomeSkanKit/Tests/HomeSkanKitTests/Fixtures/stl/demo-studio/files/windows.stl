@@ -1,0 +1,170 @@
+solid windows
+  facet normal  0.000000e+00 -1.000000e+00  0.000000e+00
+    outer loop
+      vertex   1.000000e+03  8.000000e+02  2.330000e+03
+      vertex   1.000000e+03  8.000000e+02  2.370000e+03
+      vertex  -1.000000e+03  8.000000e+02  2.370000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00  1.000000e+00  0.000000e+00
+    outer loop
+      vertex   1.000000e+03  2.200000e+03  2.330000e+03
+      vertex  -1.000000e+03  2.200000e+03  2.370000e+03
+      vertex   1.000000e+03  2.200000e+03  2.370000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00 -1.000000e+00  0.000000e+00
+    outer loop
+      vertex  -1.000000e+03  8.000000e+02  2.370000e+03
+      vertex  -1.000000e+03  8.000000e+02  2.330000e+03
+      vertex   1.000000e+03  8.000000e+02  2.330000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00  1.000000e+00  0.000000e+00
+    outer loop
+      vertex  -1.000000e+03  2.200000e+03  2.370000e+03
+      vertex   1.000000e+03  2.200000e+03  2.330000e+03
+      vertex  -1.000000e+03  2.200000e+03  2.330000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00  0.000000e+00  1.000000e+00
+    outer loop
+      vertex   1.000000e+03  8.000000e+02  2.370000e+03
+      vertex  -1.000000e+03  2.200000e+03  2.370000e+03
+      vertex  -1.000000e+03  8.000000e+02  2.370000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00  0.000000e+00  1.000000e+00
+    outer loop
+      vertex   1.000000e+03  8.000000e+02  2.370000e+03
+      vertex   1.000000e+03  2.200000e+03  2.370000e+03
+      vertex  -1.000000e+03  2.200000e+03  2.370000e+03
+    endloop
+  endfacet
+  facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+    outer loop
+      vertex  -1.000000e+03  8.000000e+02  2.370000e+03
+      vertex  -1.000000e+03  2.200000e+03  2.330000e+03
+      vertex  -1.000000e+03  8.000000e+02  2.330000e+03
+    endloop
+  endfacet
+  facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+    outer loop
+      vertex  -1.000000e+03  8.000000e+02  2.370000e+03
+      vertex  -1.000000e+03  2.200000e+03  2.370000e+03
+      vertex  -1.000000e+03  2.200000e+03  2.330000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00  0.000000e+00 -1.000000e+00
+    outer loop
+      vertex  -1.000000e+03  8.000000e+02  2.330000e+03
+      vertex   1.000000e+03  2.200000e+03  2.330000e+03
+      vertex   1.000000e+03  8.000000e+02  2.330000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00  0.000000e+00 -1.000000e+00
+    outer loop
+      vertex  -1.000000e+03  8.000000e+02  2.330000e+03
+      vertex  -1.000000e+03  2.200000e+03  2.330000e+03
+      vertex   1.000000e+03  2.200000e+03  2.330000e+03
+    endloop
+  endfacet
+  facet normal  1.000000e+00  0.000000e+00  0.000000e+00
+    outer loop
+      vertex   1.000000e+03  8.000000e+02  2.330000e+03
+      vertex   1.000000e+03  2.200000e+03  2.370000e+03
+      vertex   1.000000e+03  8.000000e+02  2.370000e+03
+    endloop
+  endfacet
+  facet normal  1.000000e+00  0.000000e+00  0.000000e+00
+    outer loop
+      vertex   1.000000e+03  8.000000e+02  2.330000e+03
+      vertex   1.000000e+03  2.200000e+03  2.330000e+03
+      vertex   1.000000e+03  2.200000e+03  2.370000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00 -1.000000e+00  0.000000e+00
+    outer loop
+      vertex  -3.030000e+03  8.000000e+02  1.800000e+03
+      vertex  -3.070000e+03  8.000000e+02  1.800000e+03
+      vertex  -3.070000e+03  8.000000e+02  2.000000e+02
+    endloop
+  endfacet
+  facet normal  0.000000e+00  1.000000e+00  0.000000e+00
+    outer loop
+      vertex  -3.030000e+03  2.200000e+03  1.800000e+03
+      vertex  -3.070000e+03  2.200000e+03  2.000000e+02
+      vertex  -3.070000e+03  2.200000e+03  1.800000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00 -1.000000e+00  0.000000e+00
+    outer loop
+      vertex  -3.070000e+03  8.000000e+02  2.000000e+02
+      vertex  -3.030000e+03  8.000000e+02  2.000000e+02
+      vertex  -3.030000e+03  8.000000e+02  1.800000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00  1.000000e+00  0.000000e+00
+    outer loop
+      vertex  -3.070000e+03  2.200000e+03  2.000000e+02
+      vertex  -3.030000e+03  2.200000e+03  1.800000e+03
+      vertex  -3.030000e+03  2.200000e+03  2.000000e+02
+    endloop
+  endfacet
+  facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+    outer loop
+      vertex  -3.070000e+03  8.000000e+02  1.800000e+03
+      vertex  -3.070000e+03  2.200000e+03  2.000000e+02
+      vertex  -3.070000e+03  8.000000e+02  2.000000e+02
+    endloop
+  endfacet
+  facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+    outer loop
+      vertex  -3.070000e+03  8.000000e+02  1.800000e+03
+      vertex  -3.070000e+03  2.200000e+03  1.800000e+03
+      vertex  -3.070000e+03  2.200000e+03  2.000000e+02
+    endloop
+  endfacet
+  facet normal  0.000000e+00  0.000000e+00 -1.000000e+00
+    outer loop
+      vertex  -3.070000e+03  8.000000e+02  2.000000e+02
+      vertex  -3.030000e+03  2.200000e+03  2.000000e+02
+      vertex  -3.030000e+03  8.000000e+02  2.000000e+02
+    endloop
+  endfacet
+  facet normal  0.000000e+00  0.000000e+00 -1.000000e+00
+    outer loop
+      vertex  -3.070000e+03  8.000000e+02  2.000000e+02
+      vertex  -3.070000e+03  2.200000e+03  2.000000e+02
+      vertex  -3.030000e+03  2.200000e+03  2.000000e+02
+    endloop
+  endfacet
+  facet normal  1.000000e+00  0.000000e+00  0.000000e+00
+    outer loop
+      vertex  -3.030000e+03  8.000000e+02  2.000000e+02
+      vertex  -3.030000e+03  2.200000e+03  1.800000e+03
+      vertex  -3.030000e+03  8.000000e+02  1.800000e+03
+    endloop
+  endfacet
+  facet normal  1.000000e+00  0.000000e+00  0.000000e+00
+    outer loop
+      vertex  -3.030000e+03  8.000000e+02  2.000000e+02
+      vertex  -3.030000e+03  2.200000e+03  2.000000e+02
+      vertex  -3.030000e+03  2.200000e+03  1.800000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00  0.000000e+00  1.000000e+00
+    outer loop
+      vertex  -3.030000e+03  8.000000e+02  1.800000e+03
+      vertex  -3.070000e+03  2.200000e+03  1.800000e+03
+      vertex  -3.070000e+03  8.000000e+02  1.800000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00  0.000000e+00  1.000000e+00
+    outer loop
+      vertex  -3.030000e+03  8.000000e+02  1.800000e+03
+      vertex  -3.030000e+03  2.200000e+03  1.800000e+03
+      vertex  -3.070000e+03  2.200000e+03  1.800000e+03
+    endloop
+  endfacet
+endsolid windows

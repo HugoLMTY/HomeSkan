@@ -1,0 +1,86 @@
+solid chair-2
+  facet normal  0.000000e+00 -1.000000e+00  0.000000e+00
+    outer loop
+      vertex   7.250000e+02  0.000000e+00 -2.125000e+02
+      vertex   1.225000e+03  0.000000e+00 -2.125000e+02
+      vertex   1.225000e+03  0.000000e+00  2.875000e+02
+    endloop
+  endfacet
+  facet normal  0.000000e+00  1.000000e+00  0.000000e+00
+    outer loop
+      vertex   7.250000e+02  8.500000e+02 -2.125000e+02
+      vertex   1.225000e+03  8.500000e+02  2.875000e+02
+      vertex   1.225000e+03  8.500000e+02 -2.125000e+02
+    endloop
+  endfacet
+  facet normal  0.000000e+00 -1.000000e+00  0.000000e+00
+    outer loop
+      vertex   1.225000e+03  0.000000e+00  2.875000e+02
+      vertex   7.250000e+02  0.000000e+00  2.875000e+02
+      vertex   7.250000e+02  0.000000e+00 -2.125000e+02
+    endloop
+  endfacet
+  facet normal  0.000000e+00  1.000000e+00  0.000000e+00
+    outer loop
+      vertex   1.225000e+03  8.500000e+02  2.875000e+02
+      vertex   7.250000e+02  8.500000e+02 -2.125000e+02
+      vertex   7.250000e+02  8.500000e+02  2.875000e+02
+    endloop
+  endfacet
+  facet normal  1.000000e+00  0.000000e+00 -1.818989e-15
+    outer loop
+      vertex   1.225000e+03  0.000000e+00 -2.125000e+02
+      vertex   1.225000e+03  8.500000e+02  2.875000e+02
+      vertex   1.225000e+03  0.000000e+00  2.875000e+02
+    endloop
+  endfacet
+  facet normal  1.000000e+00  0.000000e+00 -1.818989e-15
+    outer loop
+      vertex   1.225000e+03  0.000000e+00 -2.125000e+02
+      vertex   1.225000e+03  8.500000e+02 -2.125000e+02
+      vertex   1.225000e+03  8.500000e+02  2.875000e+02
+    endloop
+  endfacet
+  facet normal  9.094947e-16  0.000000e+00  1.000000e+00
+    outer loop
+      vertex   1.225000e+03  0.000000e+00  2.875000e+02
+      vertex   7.250000e+02  8.500000e+02  2.875000e+02
+      vertex   7.250000e+02  0.000000e+00  2.875000e+02
+    endloop
+  endfacet
+  facet normal  9.094947e-16  0.000000e+00  1.000000e+00
+    outer loop
+      vertex   1.225000e+03  0.000000e+00  2.875000e+02
+      vertex   1.225000e+03  8.500000e+02  2.875000e+02
+      vertex   7.250000e+02  8.500000e+02  2.875000e+02
+    endloop
+  endfacet
+  facet normal -1.000000e+00  0.000000e+00  1.818989e-15
+    outer loop
+      vertex   7.250000e+02  0.000000e+00  2.875000e+02
+      vertex   7.250000e+02  8.500000e+02 -2.125000e+02
+      vertex   7.250000e+02  0.000000e+00 -2.125000e+02
+    endloop
+  endfacet
+  facet normal -1.000000e+00  0.000000e+00  1.818989e-15
+    outer loop
+      vertex   7.250000e+02  0.000000e+00  2.875000e+02
+      vertex   7.250000e+02  8.500000e+02  2.875000e+02
+      vertex   7.250000e+02  8.500000e+02 -2.125000e+02
+    endloop
+  endfacet
+  facet normal  0.000000e+00  0.000000e+00 -1.000000e+00
+    outer loop
+      vertex   7.250000e+02  0.000000e+00 -2.125000e+02
+      vertex   1.225000e+03  8.500000e+02 -2.125000e+02
+      vertex   1.225000e+03  0.000000e+00 -2.125000e+02
+    endloop
+  endfacet
+  facet normal  0.000000e+00  0.000000e+00 -1.000000e+00
+    outer loop
+      vertex   7.250000e+02  0.000000e+00 -2.125000e+02
+      vertex   7.250000e+02  8.500000e+02 -2.125000e+02
+      vertex   1.225000e+03  8.500000e+02 -2.125000e+02
+    endloop
+  endfacet
+endsolid chair-2

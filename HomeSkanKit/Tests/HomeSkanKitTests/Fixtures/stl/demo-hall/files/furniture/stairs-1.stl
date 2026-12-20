@@ -1,0 +1,86 @@
+solid stairs-1
+  facet normal  0.000000e+00 -1.000000e+00  0.000000e+00
+    outer loop
+      vertex  -3.950000e+03  0.000000e+00  2.950000e+03
+      vertex  -3.950000e+03  0.000000e+00 -2.500000e+02
+      vertex  -2.950000e+03  0.000000e+00 -2.500000e+02
+    endloop
+  endfacet
+  facet normal  0.000000e+00  1.000000e+00  0.000000e+00
+    outer loop
+      vertex  -3.950000e+03  2.700000e+03  2.950000e+03
+      vertex  -2.950000e+03  2.700000e+03 -2.500000e+02
+      vertex  -3.950000e+03  2.700000e+03 -2.500000e+02
+    endloop
+  endfacet
+  facet normal  0.000000e+00 -1.000000e+00  0.000000e+00
+    outer loop
+      vertex  -2.950000e+03  0.000000e+00 -2.500000e+02
+      vertex  -2.950000e+03  0.000000e+00  2.950000e+03
+      vertex  -3.950000e+03  0.000000e+00  2.950000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00  1.000000e+00  0.000000e+00
+    outer loop
+      vertex  -2.950000e+03  2.700000e+03 -2.500000e+02
+      vertex  -3.950000e+03  2.700000e+03  2.950000e+03
+      vertex  -2.950000e+03  2.700000e+03  2.950000e+03
+    endloop
+  endfacet
+  facet normal  1.989520e-16  0.000000e+00 -1.000000e+00
+    outer loop
+      vertex  -3.950000e+03  0.000000e+00 -2.500000e+02
+      vertex  -2.950000e+03  2.700000e+03 -2.500000e+02
+      vertex  -2.950000e+03  0.000000e+00 -2.500000e+02
+    endloop
+  endfacet
+  facet normal  1.989520e-16  0.000000e+00 -1.000000e+00
+    outer loop
+      vertex  -3.950000e+03  0.000000e+00 -2.500000e+02
+      vertex  -3.950000e+03  2.700000e+03 -2.500000e+02
+      vertex  -2.950000e+03  2.700000e+03 -2.500000e+02
+    endloop
+  endfacet
+  facet normal  1.000000e+00  0.000000e+00  1.136868e-15
+    outer loop
+      vertex  -2.950000e+03  0.000000e+00 -2.500000e+02
+      vertex  -2.950000e+03  2.700000e+03  2.950000e+03
+      vertex  -2.950000e+03  0.000000e+00  2.950000e+03
+    endloop
+  endfacet
+  facet normal  1.000000e+00  0.000000e+00  1.136868e-15
+    outer loop
+      vertex  -2.950000e+03  0.000000e+00 -2.500000e+02
+      vertex  -2.950000e+03  2.700000e+03 -2.500000e+02
+      vertex  -2.950000e+03  2.700000e+03  2.950000e+03
+    endloop
+  endfacet
+  facet normal -4.547474e-16  0.000000e+00  1.000000e+00
+    outer loop
+      vertex  -2.950000e+03  0.000000e+00  2.950000e+03
+      vertex  -3.950000e+03  2.700000e+03  2.950000e+03
+      vertex  -3.950000e+03  0.000000e+00  2.950000e+03
+    endloop
+  endfacet
+  facet normal -4.547474e-16  0.000000e+00  1.000000e+00
+    outer loop
+      vertex  -2.950000e+03  0.000000e+00  2.950000e+03
+      vertex  -2.950000e+03  2.700000e+03  2.950000e+03
+      vertex  -3.950000e+03  2.700000e+03  2.950000e+03
+    endloop
+  endfacet
+  facet normal -1.000000e+00  0.000000e+00 -1.136868e-15
+    outer loop
+      vertex  -3.950000e+03  0.000000e+00  2.950000e+03
+      vertex  -3.950000e+03  2.700000e+03 -2.500000e+02
+      vertex  -3.950000e+03  0.000000e+00 -2.500000e+02
+    endloop
+  endfacet
+  facet normal -1.000000e+00  0.000000e+00 -1.136868e-15
+    outer loop
+      vertex  -3.950000e+03  0.000000e+00  2.950000e+03
+      vertex  -3.950000e+03  2.700000e+03  2.950000e+03
+      vertex  -3.950000e+03  2.700000e+03 -2.500000e+02
+    endloop
+  endfacet
+endsolid stairs-1

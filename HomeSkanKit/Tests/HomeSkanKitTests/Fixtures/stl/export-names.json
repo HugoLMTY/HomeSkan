@@ -1,0 +1,94 @@
+[
+ {
+  "input": "Living room",
+  "output": "living-room"
+ },
+ {
+  "input": "Salon d’été",
+  "output": "salon-d-ete"
+ },
+ {
+  "input": "Salon d'été",
+  "output": "salon-d-ete"
+ },
+ {
+  "input": "Pièce 2",
+  "output": "piece-2"
+ },
+ {
+  "input": "Cuisine & salle à manger",
+  "output": "cuisine-salle-a-manger"
+ },
+ {
+  "input": "Chambre n°1",
+  "output": "chambre-n-1"
+ },
+ {
+  "input": "Œuvre à l’Île",
+  "output": "uvre-a-l-ile"
+ },
+ {
+  "input": "ÉCOLE",
+  "output": "ecole"
+ },
+ {
+  "input": "  spaced   out  ",
+  "output": "spaced-out"
+ },
+ {
+  "input": "washerDryer",
+  "output": "washer-dryer"
+ },
+ {
+  "input": "RoomWithCamelCase",
+  "output": "room-with-camel-case"
+ },
+ {
+  "input": "Garage 🚗",
+  "output": "garage"
+ },
+ {
+  "input": "🏠",
+  "output": "room"
+ },
+ {
+  "input": "???",
+  "output": "room"
+ },
+ {
+  "input": "",
+  "output": "room"
+ },
+ {
+  "input": "Ça va très bien",
+  "output": "ca-va-tres-bien"
+ },
+ {
+  "input": "naïve café",
+  "output": "naive-cafe"
+ },
+ {
+  "input": "日本語の部屋",
+  "output": "room"
+ },
+ {
+  "input": "a--b__c",
+  "output": "a-b-c"
+ },
+ {
+  "input": "-Edge-",
+  "output": "edge"
+ },
+ {
+  "input": "Zoë 3",
+  "output": "zoe-3"
+ },
+ {
+  "input": "Straße",
+  "output": "stra-e"
+ },
+ {
+  "input": "İstanbul",
+  "output": "istanbul"
+ }
+]

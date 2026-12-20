@@ -1,0 +1,462 @@
+{
+ "empty": false,
+ "kind": "indoor",
+ "angle": 0,
+ "outline": [
+  {
+   "x": 1.1634144591899854e-16,
+   "y": 0
+  },
+  {
+   "x": 5.2,
+   "y": 0
+  },
+  {
+   "x": 5.2,
+   "y": 3.7999999999999994
+  },
+  {
+   "x": 0,
+   "y": 3.8000000000000003
+  }
+ ],
+ "closed": true,
+ "walls": [
+  {
+   "id": "split--1",
+   "letter": "A",
+   "a": {
+    "x": 1.1634144591899854e-16,
+    "y": 0
+   },
+   "b": {
+    "x": 5.2,
+    "y": 0
+   },
+   "length": 5.2,
+   "height": 2.5
+  },
+  {
+   "id": "wall-1",
+   "letter": "B",
+   "a": {
+    "x": 5.2,
+    "y": 0
+   },
+   "b": {
+    "x": 5.2,
+    "y": 3.7999999999999994
+   },
+   "length": 3.7999999999999994,
+   "height": 2.5
+  },
+  {
+   "id": "wall-2",
+   "letter": "C",
+   "a": {
+    "x": 5.2,
+    "y": 3.7999999999999994
+   },
+   "b": {
+    "x": 0,
+    "y": 3.8000000000000003
+   },
+   "length": 5.2,
+   "height": 2.5
+  },
+  {
+   "id": "wall-3",
+   "letter": "D",
+   "a": {
+    "x": 0,
+    "y": 3.8000000000000003
+   },
+   "b": {
+    "x": 1.1634144591899854e-16,
+    "y": 0
+   },
+   "length": 3.8000000000000003,
+   "height": 2.5
+  }
+ ],
+ "openings": [
+  {
+   "id": "door-0",
+   "kind": "door",
+   "a": {
+    "x": -2.7554552980815448e-17,
+    "y": 3.35
+   },
+   "b": {
+    "x": 2.7554552980815448e-17,
+    "y": 2.4499999999999997
+   },
+   "width": 0.9,
+   "height": 2.05,
+   "sill": 0,
+   "wall": "D"
+  },
+  {
+   "id": "window-0",
+   "kind": "window",
+   "a": {
+    "x": 0.9000000000000001,
+    "y": 0
+   },
+   "b": {
+    "x": 2.3,
+    "y": 0
+   },
+   "width": 1.4,
+   "height": 1.3,
+   "sill": 0.9,
+   "wall": "A"
+  },
+  {
+   "id": "window-1",
+   "kind": "window",
+   "a": {
+    "x": 3.0999999999999996,
+    "y": 0
+   },
+   "b": {
+    "x": 4.499999999999999,
+    "y": 0
+   },
+   "width": 1.4,
+   "height": 1.3,
+   "sill": 0.9,
+   "wall": "A"
+  },
+  {
+   "id": "window-2",
+   "kind": "window",
+   "a": {
+    "x": 5.2,
+    "y": 1.3000000000000003
+   },
+   "b": {
+    "x": 5.2,
+    "y": 2.5
+   },
+   "width": 1.2,
+   "height": 1.3,
+   "sill": 0.9,
+   "wall": "B"
+  }
+ ],
+ "objects": [
+  {
+   "id": "object-0",
+   "category": "sofa",
+   "corners": [
+    {
+     "x": 3.1500000000000004,
+     "y": 3.8000000000000003
+    },
+    {
+     "x": 1.05,
+     "y": 3.8000000000000003
+    },
+    {
+     "x": 1.05,
+     "y": 2.9
+    },
+    {
+     "x": 3.1500000000000004,
+     "y": 2.9
+    }
+   ],
+   "center": {
+    "x": 2.1,
+    "y": 3.35
+   },
+   "width": 2.1,
+   "depth": 0.9,
+   "height": 0.85,
+   "base": 0,
+   "footprint": 1.8900000000000001,
+   "floorStanding": true,
+   "placement": "against-wall",
+   "wall": "C"
+  },
+  {
+   "id": "object-1",
+   "category": "table",
+   "corners": [
+    {
+     "x": 3.3,
+     "y": 2.3
+    },
+    {
+     "x": 1.9000000000000001,
+     "y": 2.3
+    },
+    {
+     "x": 1.9000000000000001,
+     "y": 1.5
+    },
+    {
+     "x": 3.3,
+     "y": 1.5
+    }
+   ],
+   "center": {
+    "x": 2.6,
+    "y": 1.9
+   },
+   "width": 1.4,
+   "depth": 0.8,
+   "height": 0.74,
+   "base": 0,
+   "footprint": 1.1199999999999999,
+   "floorStanding": true,
+   "placement": "central",
+   "wall": null
+  },
+  {
+   "id": "object-2",
+   "category": "chair",
+   "corners": [
+    {
+     "x": 1.75,
+     "y": 0.95
+    },
+    {
+     "x": 2.25,
+     "y": 0.95
+    },
+    {
+     "x": 2.25,
+     "y": 1.45
+    },
+    {
+     "x": 1.75,
+     "y": 1.45
+    }
+   ],
+   "center": {
+    "x": 2,
+    "y": 1.2
+   },
+   "width": 0.5,
+   "depth": 0.5,
+   "height": 0.9,
+   "base": 0,
+   "footprint": 0.25,
+   "floorStanding": true,
+   "placement": "free-standing",
+   "wall": null
+  },
+  {
+   "id": "object-3",
+   "category": "chair",
+   "corners": [
+    {
+     "x": 2.95,
+     "y": 0.95
+    },
+    {
+     "x": 3.45,
+     "y": 0.95
+    },
+    {
+     "x": 3.45,
+     "y": 1.45
+    },
+    {
+     "x": 2.95,
+     "y": 1.45
+    }
+   ],
+   "center": {
+    "x": 3.2,
+    "y": 1.2
+   },
+   "width": 0.5,
+   "depth": 0.5,
+   "height": 0.9,
+   "base": 0,
+   "footprint": 0.25,
+   "floorStanding": true,
+   "placement": "free-standing",
+   "wall": null
+  },
+  {
+   "id": "object-4",
+   "category": "chair",
+   "corners": [
+    {
+     "x": 2.25,
+     "y": 2.85
+    },
+    {
+     "x": 1.75,
+     "y": 2.85
+    },
+    {
+     "x": 1.75,
+     "y": 2.35
+    },
+    {
+     "x": 2.25,
+     "y": 2.35
+    }
+   ],
+   "center": {
+    "x": 2,
+    "y": 2.6
+   },
+   "width": 0.5,
+   "depth": 0.5,
+   "height": 0.9,
+   "base": 0,
+   "footprint": 0.25,
+   "floorStanding": true,
+   "placement": "free-standing",
+   "wall": null
+  },
+  {
+   "id": "object-5",
+   "category": "chair",
+   "corners": [
+    {
+     "x": 3.45,
+     "y": 2.85
+    },
+    {
+     "x": 2.95,
+     "y": 2.85
+    },
+    {
+     "x": 2.95,
+     "y": 2.35
+    },
+    {
+     "x": 3.45,
+     "y": 2.35
+    }
+   ],
+   "center": {
+    "x": 3.2,
+    "y": 2.6
+   },
+   "width": 0.5,
+   "depth": 0.5,
+   "height": 0.9,
+   "base": 0,
+   "footprint": 0.25,
+   "floorStanding": true,
+   "placement": "free-standing",
+   "wall": null
+  },
+  {
+   "id": "object-6",
+   "category": "storage",
+   "corners": [
+    {
+     "x": 0.02500000000000005,
+     "y": 2.4
+    },
+    {
+     "x": 0.02499999999999994,
+     "y": 0.6
+    },
+    {
+     "x": 0.475,
+     "y": 0.6
+    },
+    {
+     "x": 0.4750000000000001,
+     "y": 2.4
+    }
+   ],
+   "center": {
+    "x": 0.25,
+    "y": 1.5
+   },
+   "width": 1.8,
+   "depth": 0.45,
+   "height": 1.9,
+   "base": 0,
+   "footprint": 0.81,
+   "floorStanding": true,
+   "placement": "against-wall",
+   "wall": "D"
+  },
+  {
+   "id": "object-7",
+   "category": "television",
+   "corners": [
+    {
+     "x": 5.1000000000000005,
+     "y": 3.55
+    },
+    {
+     "x": 5.1000000000000005,
+     "y": 2.45
+    },
+    {
+     "x": 5.2,
+     "y": 2.45
+    },
+    {
+     "x": 5.2,
+     "y": 3.55
+    }
+   ],
+   "center": {
+    "x": 5.15,
+    "y": 3
+   },
+   "width": 1.1,
+   "depth": 0.1,
+   "height": 0.65,
+   "base": 0.9,
+   "footprint": 0.11000000000000001,
+   "floorStanding": false,
+   "placement": "against-wall",
+   "wall": "B"
+  }
+ ],
+ "inventory": [
+  {
+   "category": "chair",
+   "count": 4
+  },
+  {
+   "category": "sofa",
+   "count": 1
+  },
+  {
+   "category": "storage",
+   "count": 1
+  },
+  {
+   "category": "table",
+   "count": 1
+  },
+  {
+   "category": "television",
+   "count": 1
+  }
+ ],
+ "floorArea": 19.759999999999998,
+ "perimeter": 18,
+ "ceilingHeight": 2.5,
+ "volume": 49.39999999999999,
+ "length": 5.2,
+ "width": 3.8000000000000003,
+ "shape": "rectangular",
+ "corners": 4,
+ "furnitureArea": 4.82,
+ "occupancy": 0.2439271255060729,
+ "freeArea": 14.939999999999998,
+ "bounds": {
+  "minX": -2.7554552980815448e-17,
+  "minY": 0,
+  "maxX": 5.2,
+  "maxY": 3.8000000000000003
+ },
+ "warnings": []
+}

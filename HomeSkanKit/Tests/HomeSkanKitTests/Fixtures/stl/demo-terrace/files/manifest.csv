@@ -1,0 +1,13 @@
+file,group,category,min_x_mm,min_y_mm,min_z_mm,max_x_mm,max_y_mm,max_z_mm
+room.stl,all,,-3075.0,-100.0,-1762.5,3075.0,2600.0,1762.5
+walls.stl,walls,,-3075.0,0.0,-1762.5,3075.0,2600.0,-1662.5
+floor.stl,floor,,-3075.0,-100.0,-1662.5,3075.0,0.0,1762.5
+doors.stl,doors,,-2525.0,0.0,-1732.5,-725.0,2100.0,-1692.5
+windows.stl,windows,,875.0,900.0,-1732.5,2075.0,2100.0,-1692.5
+furniture/table-1.stl,furniture,table,-525.0,0.0,-412.5,1075.0,750.0,487.5
+furniture/chair-1.stl,furniture,chair,-675.0,0.0,-212.5,-175.0,850.0,287.5
+furniture/chair-2.stl,furniture,chair,725.0,0.0,-212.5,1225.0,850.0,287.5
+furniture/chair-3.stl,furniture,chair,25.0,0.0,-1012.5,525.0,850.0,-512.5
+furniture/chair-4.stl,furniture,chair,25.0,0.0,587.5,525.0,850.0,1087.5
+furniture/storage-1.stl,furniture,storage,2175.0,0.0,-1562.5,2975.0,1200.0,-962.5
+furniture/sofa-1.stl,furniture,sofa,-2925.0,0.0,912.5,-925.0,800.0,1762.5

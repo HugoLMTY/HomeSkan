@@ -1,0 +1,33 @@
+{
+ "empty": true,
+ "kind": "indoor",
+ "angle": 0,
+ "outline": [],
+ "closed": false,
+ "walls": [],
+ "openings": [],
+ "objects": [],
+ "inventory": [],
+ "floorArea": 0,
+ "perimeter": 0,
+ "ceilingHeight": 0,
+ "volume": 0,
+ "length": 0,
+ "width": 0,
+ "shape": "unknown",
+ "corners": 0,
+ "furnitureArea": 0,
+ "occupancy": 0,
+ "freeArea": 0,
+ "bounds": {
+  "minX": 0,
+  "minY": 0,
+  "maxX": 0,
+  "maxY": 0
+ },
+ "warnings": [
+  {
+   "code": "no-walls"
+  }
+ ]
+}

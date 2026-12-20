@@ -1,0 +1,3 @@
+/* Les textes des autorisations qu'iOS affiche, en français. */
+"NSCameraUsageDescription" = "HomeSkan utilise la caméra et le LiDAR pour mesurer les murs, les portes, les fenêtres et les meubles d’une pièce.";
+"NSLocationWhenInUseUsageDescription" = "HomeSkan note où vous êtes, et vers où vous regardez, au début d’un scan, pour placer votre maison sur une carte plus tard.";

@@ -1,0 +1,86 @@
+solid doors
+  facet normal  0.000000e+00 -1.000000e+00  0.000000e+00
+    outer loop
+      vertex   8.750000e+02  0.000000e+00 -2.330000e+03
+      vertex   8.750000e+02  0.000000e+00 -2.370000e+03
+      vertex   1.725000e+03  0.000000e+00 -2.370000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00  1.000000e+00  0.000000e+00
+    outer loop
+      vertex   8.750000e+02  2.050000e+03 -2.330000e+03
+      vertex   1.725000e+03  2.050000e+03 -2.370000e+03
+      vertex   8.750000e+02  2.050000e+03 -2.370000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00 -1.000000e+00  0.000000e+00
+    outer loop
+      vertex   1.725000e+03  0.000000e+00 -2.370000e+03
+      vertex   1.725000e+03  0.000000e+00 -2.330000e+03
+      vertex   8.750000e+02  0.000000e+00 -2.330000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00  1.000000e+00  0.000000e+00
+    outer loop
+      vertex   1.725000e+03  2.050000e+03 -2.370000e+03
+      vertex   8.750000e+02  2.050000e+03 -2.330000e+03
+      vertex   1.725000e+03  2.050000e+03 -2.330000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00  0.000000e+00 -1.000000e+00
+    outer loop
+      vertex   8.750000e+02  0.000000e+00 -2.370000e+03
+      vertex   1.725000e+03  2.050000e+03 -2.370000e+03
+      vertex   1.725000e+03  0.000000e+00 -2.370000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00  0.000000e+00 -1.000000e+00
+    outer loop
+      vertex   8.750000e+02  0.000000e+00 -2.370000e+03
+      vertex   8.750000e+02  2.050000e+03 -2.370000e+03
+      vertex   1.725000e+03  2.050000e+03 -2.370000e+03
+    endloop
+  endfacet
+  facet normal  1.000000e+00  0.000000e+00  0.000000e+00
+    outer loop
+      vertex   1.725000e+03  0.000000e+00 -2.370000e+03
+      vertex   1.725000e+03  2.050000e+03 -2.330000e+03
+      vertex   1.725000e+03  0.000000e+00 -2.330000e+03
+    endloop
+  endfacet
+  facet normal  1.000000e+00  0.000000e+00  0.000000e+00
+    outer loop
+      vertex   1.725000e+03  0.000000e+00 -2.370000e+03
+      vertex   1.725000e+03  2.050000e+03 -2.370000e+03
+      vertex   1.725000e+03  2.050000e+03 -2.330000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00  0.000000e+00  1.000000e+00
+    outer loop
+      vertex   1.725000e+03  0.000000e+00 -2.330000e+03
+      vertex   8.750000e+02  2.050000e+03 -2.330000e+03
+      vertex   8.750000e+02  0.000000e+00 -2.330000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00  0.000000e+00  1.000000e+00
+    outer loop
+      vertex   1.725000e+03  0.000000e+00 -2.330000e+03
+      vertex   1.725000e+03  2.050000e+03 -2.330000e+03
+      vertex   8.750000e+02  2.050000e+03 -2.330000e+03
+    endloop
+  endfacet
+  facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+    outer loop
+      vertex   8.750000e+02  0.000000e+00 -2.330000e+03
+      vertex   8.750000e+02  2.050000e+03 -2.370000e+03
+      vertex   8.750000e+02  0.000000e+00 -2.370000e+03
+    endloop
+  endfacet
+  facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+    outer loop
+      vertex   8.750000e+02  0.000000e+00 -2.330000e+03
+      vertex   8.750000e+02  2.050000e+03 -2.330000e+03
+      vertex   8.750000e+02  2.050000e+03 -2.370000e+03
+    endloop
+  endfacet
+endsolid doors

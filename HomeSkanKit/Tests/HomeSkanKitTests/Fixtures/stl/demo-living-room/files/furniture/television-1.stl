@@ -1,0 +1,86 @@
+solid television-1
+  facet normal  0.000000e+00 -1.000000e+00  0.000000e+00
+    outer loop
+      vertex  -2.600000e+03  9.000000e+02 -1.650000e+03
+      vertex  -2.500000e+03  9.000000e+02 -1.650000e+03
+      vertex  -2.500000e+03  9.000000e+02 -5.500000e+02
+    endloop
+  endfacet
+  facet normal  0.000000e+00  1.000000e+00  0.000000e+00
+    outer loop
+      vertex  -2.600000e+03  1.550000e+03 -1.650000e+03
+      vertex  -2.500000e+03  1.550000e+03 -5.500000e+02
+      vertex  -2.500000e+03  1.550000e+03 -1.650000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00 -1.000000e+00  0.000000e+00
+    outer loop
+      vertex  -2.500000e+03  9.000000e+02 -5.500000e+02
+      vertex  -2.600000e+03  9.000000e+02 -5.500000e+02
+      vertex  -2.600000e+03  9.000000e+02 -1.650000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00  1.000000e+00  0.000000e+00
+    outer loop
+      vertex  -2.500000e+03  1.550000e+03 -5.500000e+02
+      vertex  -2.600000e+03  1.550000e+03 -1.650000e+03
+      vertex  -2.600000e+03  1.550000e+03 -5.500000e+02
+    endloop
+  endfacet
+  facet normal  1.000000e+00  0.000000e+00 -8.268134e-16
+    outer loop
+      vertex  -2.500000e+03  9.000000e+02 -1.650000e+03
+      vertex  -2.500000e+03  1.550000e+03 -5.500000e+02
+      vertex  -2.500000e+03  9.000000e+02 -5.500000e+02
+    endloop
+  endfacet
+  facet normal  1.000000e+00  0.000000e+00 -8.268134e-16
+    outer loop
+      vertex  -2.500000e+03  9.000000e+02 -1.650000e+03
+      vertex  -2.500000e+03  1.550000e+03 -1.650000e+03
+      vertex  -2.500000e+03  1.550000e+03 -5.500000e+02
+    endloop
+  endfacet
+  facet normal  0.000000e+00  0.000000e+00  1.000000e+00
+    outer loop
+      vertex  -2.500000e+03  9.000000e+02 -5.500000e+02
+      vertex  -2.600000e+03  1.550000e+03 -5.500000e+02
+      vertex  -2.600000e+03  9.000000e+02 -5.500000e+02
+    endloop
+  endfacet
+  facet normal  0.000000e+00  0.000000e+00  1.000000e+00
+    outer loop
+      vertex  -2.500000e+03  9.000000e+02 -5.500000e+02
+      vertex  -2.500000e+03  1.550000e+03 -5.500000e+02
+      vertex  -2.600000e+03  1.550000e+03 -5.500000e+02
+    endloop
+  endfacet
+  facet normal -1.000000e+00  0.000000e+00  8.268134e-16
+    outer loop
+      vertex  -2.600000e+03  9.000000e+02 -5.500000e+02
+      vertex  -2.600000e+03  1.550000e+03 -1.650000e+03
+      vertex  -2.600000e+03  9.000000e+02 -1.650000e+03
+    endloop
+  endfacet
+  facet normal -1.000000e+00  0.000000e+00  8.268134e-16
+    outer loop
+      vertex  -2.600000e+03  9.000000e+02 -5.500000e+02
+      vertex  -2.600000e+03  1.550000e+03 -5.500000e+02
+      vertex  -2.600000e+03  1.550000e+03 -1.650000e+03
+    endloop
+  endfacet
+  facet normal  1.364242e-14  0.000000e+00 -1.000000e+00
+    outer loop
+      vertex  -2.600000e+03  9.000000e+02 -1.650000e+03
+      vertex  -2.500000e+03  1.550000e+03 -1.650000e+03
+      vertex  -2.500000e+03  9.000000e+02 -1.650000e+03
+    endloop
+  endfacet
+  facet normal  1.364242e-14  0.000000e+00 -1.000000e+00
+    outer loop
+      vertex  -2.600000e+03  9.000000e+02 -1.650000e+03
+      vertex  -2.600000e+03  1.550000e+03 -1.650000e+03
+      vertex  -2.500000e+03  1.550000e+03 -1.650000e+03
+    endloop
+  endfacet
+endsolid television-1

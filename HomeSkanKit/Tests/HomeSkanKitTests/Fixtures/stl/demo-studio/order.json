@@ -1,0 +1,15 @@
+[
+ "room.stl",
+ "walls.stl",
+ "floor.stl",
+ "ceiling.stl",
+ "doors.stl",
+ "windows.stl",
+ "furniture/bed-1.stl",
+ "furniture/storage-1.stl",
+ "furniture/table-1.stl",
+ "furniture/chair-1.stl",
+ "furniture/sink-1.stl",
+ "furniture/refrigerator-1.stl",
+ "manifest.csv"
+]

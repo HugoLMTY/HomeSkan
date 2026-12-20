@@ -1,0 +1,10 @@
+{
+ "kind": "indoor",
+ "room": {
+  "walls": [],
+  "doors": [],
+  "windows": [],
+  "openings": [],
+  "objects": []
+ }
+}

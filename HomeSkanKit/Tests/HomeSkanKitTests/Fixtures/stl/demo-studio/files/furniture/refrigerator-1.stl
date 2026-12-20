@@ -1,0 +1,86 @@
+solid refrigerator-1
+  facet normal  0.000000e+00 -1.000000e+00  0.000000e+00
+    outer loop
+      vertex  -2.950000e+03  0.000000e+00  1.650000e+03
+      vertex  -2.950000e+03  0.000000e+00  9.500000e+02
+      vertex  -2.250000e+03  0.000000e+00  9.500000e+02
+    endloop
+  endfacet
+  facet normal  0.000000e+00  1.000000e+00  0.000000e+00
+    outer loop
+      vertex  -2.950000e+03  1.800000e+03  1.650000e+03
+      vertex  -2.250000e+03  1.800000e+03  9.500000e+02
+      vertex  -2.950000e+03  1.800000e+03  9.500000e+02
+    endloop
+  endfacet
+  facet normal  0.000000e+00 -1.000000e+00  0.000000e+00
+    outer loop
+      vertex  -2.250000e+03  0.000000e+00  9.500000e+02
+      vertex  -2.250000e+03  0.000000e+00  1.650000e+03
+      vertex  -2.950000e+03  0.000000e+00  1.650000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00  1.000000e+00  0.000000e+00
+    outer loop
+      vertex  -2.250000e+03  1.800000e+03  9.500000e+02
+      vertex  -2.950000e+03  1.800000e+03  1.650000e+03
+      vertex  -2.250000e+03  1.800000e+03  1.650000e+03
+    endloop
+  endfacet
+  facet normal  4.872293e-16  0.000000e+00 -1.000000e+00
+    outer loop
+      vertex  -2.950000e+03  0.000000e+00  9.500000e+02
+      vertex  -2.250000e+03  1.800000e+03  9.500000e+02
+      vertex  -2.250000e+03  0.000000e+00  9.500000e+02
+    endloop
+  endfacet
+  facet normal  4.872293e-16  0.000000e+00 -1.000000e+00
+    outer loop
+      vertex  -2.950000e+03  0.000000e+00  9.500000e+02
+      vertex  -2.950000e+03  1.800000e+03  9.500000e+02
+      vertex  -2.250000e+03  1.800000e+03  9.500000e+02
+    endloop
+  endfacet
+  facet normal  1.000000e+00  0.000000e+00  0.000000e+00
+    outer loop
+      vertex  -2.250000e+03  0.000000e+00  9.500000e+02
+      vertex  -2.250000e+03  1.800000e+03  1.650000e+03
+      vertex  -2.250000e+03  0.000000e+00  1.650000e+03
+    endloop
+  endfacet
+  facet normal  1.000000e+00  0.000000e+00  0.000000e+00
+    outer loop
+      vertex  -2.250000e+03  0.000000e+00  9.500000e+02
+      vertex  -2.250000e+03  1.800000e+03  9.500000e+02
+      vertex  -2.250000e+03  1.800000e+03  1.650000e+03
+    endloop
+  endfacet
+  facet normal -6.496391e-16  0.000000e+00  1.000000e+00
+    outer loop
+      vertex  -2.250000e+03  0.000000e+00  1.650000e+03
+      vertex  -2.950000e+03  1.800000e+03  1.650000e+03
+      vertex  -2.950000e+03  0.000000e+00  1.650000e+03
+    endloop
+  endfacet
+  facet normal -6.496391e-16  0.000000e+00  1.000000e+00
+    outer loop
+      vertex  -2.250000e+03  0.000000e+00  1.650000e+03
+      vertex  -2.250000e+03  1.800000e+03  1.650000e+03
+      vertex  -2.950000e+03  1.800000e+03  1.650000e+03
+    endloop
+  endfacet
+  facet normal -1.000000e+00  0.000000e+00  6.496391e-16
+    outer loop
+      vertex  -2.950000e+03  0.000000e+00  1.650000e+03
+      vertex  -2.950000e+03  1.800000e+03  9.500000e+02
+      vertex  -2.950000e+03  0.000000e+00  9.500000e+02
+    endloop
+  endfacet
+  facet normal -1.000000e+00  0.000000e+00  6.496391e-16
+    outer loop
+      vertex  -2.950000e+03  0.000000e+00  1.650000e+03
+      vertex  -2.950000e+03  1.800000e+03  1.650000e+03
+      vertex  -2.950000e+03  1.800000e+03  9.500000e+02
+    endloop
+  endfacet
+endsolid refrigerator-1

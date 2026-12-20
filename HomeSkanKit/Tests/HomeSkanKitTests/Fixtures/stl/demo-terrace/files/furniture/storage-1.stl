@@ -1,0 +1,86 @@
+solid storage-1
+  facet normal  0.000000e+00 -1.000000e+00  0.000000e+00
+    outer loop
+      vertex   2.975000e+03  0.000000e+00 -1.562500e+03
+      vertex   2.975000e+03  0.000000e+00 -9.625000e+02
+      vertex   2.175000e+03  0.000000e+00 -9.625000e+02
+    endloop
+  endfacet
+  facet normal  0.000000e+00  1.000000e+00  0.000000e+00
+    outer loop
+      vertex   2.975000e+03  1.200000e+03 -1.562500e+03
+      vertex   2.175000e+03  1.200000e+03 -9.625000e+02
+      vertex   2.975000e+03  1.200000e+03 -9.625000e+02
+    endloop
+  endfacet
+  facet normal  0.000000e+00 -1.000000e+00  0.000000e+00
+    outer loop
+      vertex   2.175000e+03  0.000000e+00 -9.625000e+02
+      vertex   2.175000e+03  0.000000e+00 -1.562500e+03
+      vertex   2.975000e+03  0.000000e+00 -1.562500e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00  1.000000e+00  0.000000e+00
+    outer loop
+      vertex   2.175000e+03  1.200000e+03 -9.625000e+02
+      vertex   2.975000e+03  1.200000e+03 -1.562500e+03
+      vertex   2.175000e+03  1.200000e+03 -1.562500e+03
+    endloop
+  endfacet
+  facet normal -2.842171e-16  0.000000e+00  1.000000e+00
+    outer loop
+      vertex   2.975000e+03  0.000000e+00 -9.625000e+02
+      vertex   2.175000e+03  1.200000e+03 -9.625000e+02
+      vertex   2.175000e+03  0.000000e+00 -9.625000e+02
+    endloop
+  endfacet
+  facet normal -2.842171e-16  0.000000e+00  1.000000e+00
+    outer loop
+      vertex   2.975000e+03  0.000000e+00 -9.625000e+02
+      vertex   2.975000e+03  1.200000e+03 -9.625000e+02
+      vertex   2.175000e+03  1.200000e+03 -9.625000e+02
+    endloop
+  endfacet
+  facet normal -1.000000e+00  0.000000e+00 -1.515825e-15
+    outer loop
+      vertex   2.175000e+03  0.000000e+00 -9.625000e+02
+      vertex   2.175000e+03  1.200000e+03 -1.562500e+03
+      vertex   2.175000e+03  0.000000e+00 -1.562500e+03
+    endloop
+  endfacet
+  facet normal -1.000000e+00  0.000000e+00 -1.515825e-15
+    outer loop
+      vertex   2.175000e+03  0.000000e+00 -9.625000e+02
+      vertex   2.175000e+03  1.200000e+03 -9.625000e+02
+      vertex   2.175000e+03  1.200000e+03 -1.562500e+03
+    endloop
+  endfacet
+  facet normal -2.842171e-16  0.000000e+00 -1.000000e+00
+    outer loop
+      vertex   2.175000e+03  0.000000e+00 -1.562500e+03
+      vertex   2.975000e+03  1.200000e+03 -1.562500e+03
+      vertex   2.975000e+03  0.000000e+00 -1.562500e+03
+    endloop
+  endfacet
+  facet normal -2.842171e-16  0.000000e+00 -1.000000e+00
+    outer loop
+      vertex   2.175000e+03  0.000000e+00 -1.562500e+03
+      vertex   2.175000e+03  1.200000e+03 -1.562500e+03
+      vertex   2.975000e+03  1.200000e+03 -1.562500e+03
+    endloop
+  endfacet
+  facet normal  1.000000e+00  0.000000e+00  1.515825e-15
+    outer loop
+      vertex   2.975000e+03  0.000000e+00 -1.562500e+03
+      vertex   2.975000e+03  1.200000e+03 -9.625000e+02
+      vertex   2.975000e+03  0.000000e+00 -9.625000e+02
+    endloop
+  endfacet
+  facet normal  1.000000e+00  0.000000e+00  1.515825e-15
+    outer loop
+      vertex   2.975000e+03  0.000000e+00 -1.562500e+03
+      vertex   2.975000e+03  1.200000e+03 -1.562500e+03
+      vertex   2.975000e+03  1.200000e+03 -9.625000e+02
+    endloop
+  endfacet
+endsolid storage-1

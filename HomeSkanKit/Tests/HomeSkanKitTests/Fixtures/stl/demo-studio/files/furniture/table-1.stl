@@ -1,0 +1,86 @@
+solid table-1
+  facet normal  0.000000e+00 -1.000000e+00  0.000000e+00
+    outer loop
+      vertex  -2.200000e+03  0.000000e+00  1.550000e+03
+      vertex  -2.200000e+03  0.000000e+00  8.500000e+02
+      vertex  -1.000000e+03  0.000000e+00  8.500000e+02
+    endloop
+  endfacet
+  facet normal  0.000000e+00  1.000000e+00  0.000000e+00
+    outer loop
+      vertex  -2.200000e+03  7.500000e+02  1.550000e+03
+      vertex  -1.000000e+03  7.500000e+02  8.500000e+02
+      vertex  -2.200000e+03  7.500000e+02  8.500000e+02
+    endloop
+  endfacet
+  facet normal  0.000000e+00 -1.000000e+00  0.000000e+00
+    outer loop
+      vertex  -1.000000e+03  0.000000e+00  8.500000e+02
+      vertex  -1.000000e+03  0.000000e+00  1.550000e+03
+      vertex  -2.200000e+03  0.000000e+00  1.550000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00  1.000000e+00  0.000000e+00
+    outer loop
+      vertex  -1.000000e+03  7.500000e+02  8.500000e+02
+      vertex  -2.200000e+03  7.500000e+02  1.550000e+03
+      vertex  -1.000000e+03  7.500000e+02  1.550000e+03
+    endloop
+  endfacet
+  facet normal  0.000000e+00  0.000000e+00 -1.000000e+00
+    outer loop
+      vertex  -2.200000e+03  0.000000e+00  8.500000e+02
+      vertex  -1.000000e+03  7.500000e+02  8.500000e+02
+      vertex  -1.000000e+03  0.000000e+00  8.500000e+02
+    endloop
+  endfacet
+  facet normal  0.000000e+00  0.000000e+00 -1.000000e+00
+    outer loop
+      vertex  -2.200000e+03  0.000000e+00  8.500000e+02
+      vertex  -2.200000e+03  7.500000e+02  8.500000e+02
+      vertex  -1.000000e+03  7.500000e+02  8.500000e+02
+    endloop
+  endfacet
+  facet normal  1.000000e+00  0.000000e+00  0.000000e+00
+    outer loop
+      vertex  -1.000000e+03  0.000000e+00  8.500000e+02
+      vertex  -1.000000e+03  7.500000e+02  1.550000e+03
+      vertex  -1.000000e+03  0.000000e+00  1.550000e+03
+    endloop
+  endfacet
+  facet normal  1.000000e+00  0.000000e+00  0.000000e+00
+    outer loop
+      vertex  -1.000000e+03  0.000000e+00  8.500000e+02
+      vertex  -1.000000e+03  7.500000e+02  8.500000e+02
+      vertex  -1.000000e+03  7.500000e+02  1.550000e+03
+    endloop
+  endfacet
+  facet normal -3.789561e-16  0.000000e+00  1.000000e+00
+    outer loop
+      vertex  -1.000000e+03  0.000000e+00  1.550000e+03
+      vertex  -2.200000e+03  7.500000e+02  1.550000e+03
+      vertex  -2.200000e+03  0.000000e+00  1.550000e+03
+    endloop
+  endfacet
+  facet normal -3.789561e-16  0.000000e+00  1.000000e+00
+    outer loop
+      vertex  -1.000000e+03  0.000000e+00  1.550000e+03
+      vertex  -1.000000e+03  7.500000e+02  1.550000e+03
+      vertex  -2.200000e+03  7.500000e+02  1.550000e+03
+    endloop
+  endfacet
+  facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+    outer loop
+      vertex  -2.200000e+03  0.000000e+00  1.550000e+03
+      vertex  -2.200000e+03  7.500000e+02  8.500000e+02
+      vertex  -2.200000e+03  0.000000e+00  8.500000e+02
+    endloop
+  endfacet
+  facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+    outer loop
+      vertex  -2.200000e+03  0.000000e+00  1.550000e+03
+      vertex  -2.200000e+03  7.500000e+02  1.550000e+03
+      vertex  -2.200000e+03  7.500000e+02  8.500000e+02
+    endloop
+  endfacet
+endsolid table-1

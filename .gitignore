@@ -1,0 +1,10 @@
+# Xcode
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.swiftpm/
+HomeSkanKit/.build/
+HomeSkanKit/.swiftpm/
+# macOS
+.DS_Store
