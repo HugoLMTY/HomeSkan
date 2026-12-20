@@ -276,7 +276,7 @@ struct ScanRowView: View {
                     Text(scan.name).lineLimit(1).foregroundStyle(Theme.foreground)
                     if scan.draft != nil { ChipLabel(text: L("scan.paused"), warning: true) }
                 }
-                Text(facts).font(.footnote).foregroundStyle(Theme.secondary).lineLimit(1)
+                Text(facts).font(.footnote).foregroundStyle(Theme.secondary).lineLimit(2)
             }
         }
         .padding(.vertical, 2)

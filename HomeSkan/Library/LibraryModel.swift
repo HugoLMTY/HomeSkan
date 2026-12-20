@@ -265,7 +265,7 @@ final class LibraryModel: ObservableObject {
         let parser = ISO8601DateFormatter()
         parser.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
         guard let date = parser.date(from: iso) ?? ISO8601DateFormatter().date(from: iso) else { return iso }
-        return date.formatted(date: .abbreviated, time: .shortened)
+        return date.formatted(date: .abbreviated, time: .omitted)
     }
 
     static func areaText(_ area: Double) -> String {
